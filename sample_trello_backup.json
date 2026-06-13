@@ -1,0 +1,483 @@
+{
+  "id": "org123",
+  "name": "我的团队",
+  "boards": [
+    {
+      "id": "board1",
+      "name": "产品开发项目",
+      "desc": "产品开发的主看板",
+      "closed": false,
+      "idOrganization": "org123"
+    },
+    {
+      "id": "board2",
+      "name": "市场营销活动",
+      "desc": "市场推广相关任务",
+      "closed": false,
+      "idOrganization": "org123"
+    },
+    {
+      "id": "board3",
+      "name": "归档项目",
+      "desc": "已完成的旧项目",
+      "closed": true,
+      "idOrganization": "org123"
+    }
+  ],
+  "lists": [
+    {
+      "id": "list1",
+      "name": "待办事项",
+      "closed": false,
+      "idBoard": "board1",
+      "pos": 1
+    },
+    {
+      "id": "list2",
+      "name": "进行中",
+      "closed": false,
+      "idBoard": "board1",
+      "pos": 2
+    },
+    {
+      "id": "list3",
+      "name": "已完成",
+      "closed": false,
+      "idBoard": "board1",
+      "pos": 3
+    },
+    {
+      "id": "list4",
+      "name": "策划阶段",
+      "closed": false,
+      "idBoard": "board2",
+      "pos": 1
+    },
+    {
+      "id": "list5",
+      "name": "执行中",
+      "closed": false,
+      "idBoard": "board2",
+      "pos": 2
+    },
+    {
+      "id": "list6",
+      "name": "已完成",
+      "closed": false,
+      "idBoard": "board2",
+      "pos": 3
+    }
+  ],
+  "members": [
+    {
+      "id": "user1",
+      "username": "zhangsan",
+      "fullName": "张三",
+      "initials": "ZS"
+    },
+    {
+      "id": "user2",
+      "username": "lisi",
+      "fullName": "李四",
+      "initials": "LS"
+    },
+    {
+      "id": "user3",
+      "username": "wangwu",
+      "fullName": "王五",
+      "initials": "WW"
+    },
+    {
+      "id": "user4",
+      "username": "zhaoliu",
+      "fullName": "赵六",
+      "initials": "ZL"
+    }
+  ],
+  "labels": [
+    {
+      "id": "label1",
+      "name": "高优先级",
+      "color": "red",
+      "idBoard": "board1"
+    },
+    {
+      "id": "label2",
+      "name": "中优先级",
+      "color": "yellow",
+      "idBoard": "board1"
+    },
+    {
+      "id": "label3",
+      "name": "低优先级",
+      "color": "green",
+      "idBoard": "board1"
+    },
+    {
+      "id": "label4",
+      "name": "Bug",
+      "color": "red",
+      "idBoard": "board1"
+    },
+    {
+      "id": "label5",
+      "name": "新功能",
+      "color": "blue",
+      "idBoard": "board1"
+    },
+    {
+      "id": "label6",
+      "name": "紧急",
+      "color": "orange",
+      "idBoard": "board2"
+    },
+    {
+      "id": "label7",
+      "name": "常规",
+      "color": "purple",
+      "idBoard": "board2"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card1",
+      "name": "设计用户登录界面",
+      "desc": "需要设计一个现代化的用户登录界面，支持邮箱和手机号登录。",
+      "closed": false,
+      "idBoard": "board1",
+      "idList": "list1",
+      "idMembers": ["user1", "user2"],
+      "idLabels": ["label2", "label5"],
+      "due": "2026-06-20T18:00:00.000Z",
+      "dueComplete": false,
+      "url": "https://trello.com/c/abc123",
+      "shortUrl": "https://trello.com/c/abc123",
+      "dateLastActivity": "2026-06-10T10:30:00.000Z",
+      "badges": {
+        "comments": [{"id": "c1"}, {"id": "c2"}],
+        "attachments": [{"id": "a1"}]
+      },
+      "checklists": [
+        {
+          "id": "check1",
+          "name": "设计任务清单",
+          "checkItems": [
+            {
+              "id": "item1",
+              "name": "绘制线框图",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item2",
+              "name": "设计高保真UI",
+              "state": "incomplete",
+              "due": "2026-06-18T12:00:00.000Z"
+            },
+            {
+              "id": "item3",
+              "name": "准备设计规范文档",
+              "state": "incomplete",
+              "due": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "card2",
+      "name": "修复登录页面加载缓慢问题",
+      "desc": "登录页面首次加载需要5秒以上，需要优化性能。",
+      "closed": false,
+      "idBoard": "board1",
+      "idList": "list2",
+      "idMembers": ["user2"],
+      "idLabels": ["label1", "label4"],
+      "due": "2026-06-15T12:00:00.000Z",
+      "dueComplete": false,
+      "url": "https://trello.com/c/def456",
+      "shortUrl": "https://trello.com/c/def456",
+      "dateLastActivity": "2026-06-12T14:20:00.000Z",
+      "badges": {
+        "comments": [{"id": "c3"}, {"id": "c4"}, {"id": "c5"}],
+        "attachments": []
+      },
+      "checklists": [
+        {
+          "id": "check2",
+          "name": "性能检查清单",
+          "checkItems": [
+            {
+              "id": "item4",
+              "name": "分析网络请求",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item5",
+              "name": "优化图片资源",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item6",
+              "name": "压缩JavaScript和CSS",
+              "state": "incomplete",
+              "due": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "card3",
+      "name": "实现用户注册功能",
+      "desc": "完成用户注册模块的后端和前端开发。",
+      "closed": false,
+      "idBoard": "board1",
+      "idList": "list3",
+      "idMembers": ["user3"],
+      "idLabels": ["label2", "label5"],
+      "due": "2026-06-10T18:00:00.000Z",
+      "dueComplete": true,
+      "url": "https://trello.com/c/ghi789",
+      "shortUrl": "https://trello.com/c/ghi789",
+      "dateLastActivity": "2026-06-09T16:45:00.000Z",
+      "badges": {
+        "comments": [{"id": "c6"}],
+        "attachments": [{"id": "a2"}, {"id": "a3"}]
+      },
+      "checklists": [
+        {
+          "id": "check3",
+          "name": "开发任务",
+          "checkItems": [
+            {
+              "id": "item7",
+              "name": "后端API开发",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item8",
+              "name": "前端页面开发",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item9",
+              "name": "单元测试",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item10",
+              "name": "集成测试",
+              "state": "complete",
+              "due": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "card4",
+      "name": "编写API文档",
+      "desc": "为所有后端接口编写详细的API文档。",
+      "closed": false,
+      "idBoard": "board1",
+      "idList": "list1",
+      "idMembers": ["user4"],
+      "idLabels": ["label3"],
+      "due": null,
+      "dueComplete": false,
+      "url": "https://trello.com/c/jkl012",
+      "shortUrl": "https://trello.com/c/jkl012",
+      "dateLastActivity": "2026-06-08T09:00:00.000Z",
+      "badges": {
+        "comments": [],
+        "attachments": []
+      },
+      "checklists": []
+    },
+    {
+      "id": "card5",
+      "name": "制定Q3营销计划",
+      "desc": "规划第三季度的市场营销活动和预算。",
+      "closed": false,
+      "idBoard": "board2",
+      "idList": "list4",
+      "idMembers": ["user1", "user4"],
+      "idLabels": ["label6"],
+      "due": "2026-06-25T18:00:00.000Z",
+      "dueComplete": false,
+      "url": "https://trello.com/c/mno345",
+      "shortUrl": "https://trello.com/c/mno345",
+      "dateLastActivity": "2026-06-11T11:30:00.000Z",
+      "badges": {
+        "comments": [{"id": "c7"}],
+        "attachments": [{"id": "a4"}]
+      },
+      "checklists": [
+        {
+          "id": "check4",
+          "name": "计划内容",
+          "checkItems": [
+            {
+              "id": "item11",
+              "name": "市场调研",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item12",
+              "name": "竞品分析",
+              "state": "incomplete",
+              "due": null
+            },
+            {
+              "id": "item13",
+              "name": "预算编制",
+              "state": "incomplete",
+              "due": null
+            },
+            {
+              "id": "item14",
+              "name": "活动时间表",
+              "state": "incomplete",
+              "due": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "card6",
+      "name": "社交媒体推广",
+      "desc": "在微信、微博等平台发布产品推广内容。",
+      "closed": false,
+      "idBoard": "board2",
+      "idList": "list5",
+      "idMembers": ["user4"],
+      "idLabels": ["label7"],
+      "due": "2026-06-18T12:00:00.000Z",
+      "dueComplete": false,
+      "url": "https://trello.com/c/pqr678",
+      "shortUrl": "https://trello.com/c/pqr678",
+      "dateLastActivity": "2026-06-12T08:15:00.000Z",
+      "badges": {
+        "comments": [],
+        "attachments": [{"id": "a5"}]
+      },
+      "checklists": [
+        {
+          "id": "check5",
+          "name": "发布清单",
+          "checkItems": [
+            {
+              "id": "item15",
+              "name": "准备宣传文案",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item16",
+              "name": "设计宣传图片",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item17",
+              "name": "微信公众号发布",
+              "state": "incomplete",
+              "due": "2026-06-16T10:00:00.000Z"
+            },
+            {
+              "id": "item18",
+              "name": "微博发布",
+              "state": "incomplete",
+              "due": "2026-06-16T11:00:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "card7",
+      "name": "已归档的旧卡片",
+      "desc": "这张卡片已经完成并归档",
+      "closed": true,
+      "idBoard": "board1",
+      "idList": "list3",
+      "idMembers": ["user2"],
+      "idLabels": [],
+      "due": "2026-05-01T18:00:00.000Z",
+      "dueComplete": true,
+      "url": "https://trello.com/c/stu901",
+      "shortUrl": "https://trello.com/c/stu901",
+      "dateLastActivity": "2026-05-02T10:00:00.000Z",
+      "badges": {
+        "comments": [],
+        "attachments": []
+      },
+      "checklists": []
+    },
+    {
+      "id": "card8",
+      "name": "优化移动端适配",
+      "desc": "确保产品在各种移动设备上都有良好的显示效果。",
+      "closed": false,
+      "idBoard": "board1",
+      "idList": "list2",
+      "idMembers": ["user1", "user3"],
+      "idLabels": ["label2"],
+      "due": "2026-06-22T18:00:00.000Z",
+      "dueComplete": false,
+      "url": "https://trello.com/c/vwx234",
+      "shortUrl": "https://trello.com/c/vwx234",
+      "dateLastActivity": "2026-06-12T16:00:00.000Z",
+      "badges": {
+        "comments": [{"id": "c8"}],
+        "attachments": []
+      },
+      "checklists": [
+        {
+          "id": "check6",
+          "name": "测试设备清单",
+          "checkItems": [
+            {
+              "id": "item19",
+              "name": "iPhone 14 Pro",
+              "state": "complete",
+              "due": null
+            },
+            {
+              "id": "item20",
+              "name": "Samsung Galaxy S23",
+              "state": "incomplete",
+              "due": null
+            },
+            {
+              "id": "item21",
+              "name": "iPad Pro",
+              "state": "incomplete",
+              "due": null
+            },
+            {
+              "id": "item22",
+              "name": "小米13",
+              "state": "incomplete",
+              "due": null
+            },
+            {
+              "id": "item23",
+              "name": "华为Mate 60",
+              "state": "incomplete",
+              "due": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
