@@ -1,0 +1,421 @@
+{
+  "id": "5a7f8b9c1d2e3f4a5b6c7d8e",
+  "name": "产品开发项目",
+  "desc": "产品开发的主看板，包含所有迭代任务",
+  "descData": null,
+  "closed": false,
+  "pinned": false,
+  "url": "https://trello.com/b/abc123",
+  "shortUrl": "https://trello.com/b/abc123",
+  "labelNames": {
+    "green": "低优先级",
+    "yellow": "中优先级",
+    "orange": "",
+    "red": "高优先级",
+    "purple": "",
+    "blue": "新功能",
+    "sky": "",
+    "lime": "",
+    "pink": "",
+    "black": "Bug"
+  },
+  "lists": [
+    {
+      "id": "list001",
+      "name": "待办事项",
+      "closed": false,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 1,
+      "subscribed": false
+    },
+    {
+      "id": "list002",
+      "name": "进行中",
+      "closed": false,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 2,
+      "subscribed": false
+    },
+    {
+      "id": "list003",
+      "name": "已完成",
+      "closed": false,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 3,
+      "subscribed": false
+    },
+    {
+      "id": "list004",
+      "name": "已归档列表",
+      "closed": true,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 4,
+      "subscribed": false
+    }
+  ],
+  "cards": [
+    {
+      "id": "card001",
+      "name": "设计用户登录界面",
+      "desc": "需要设计一个现代化的用户登录界面，支持邮箱和手机号登录。",
+      "descData": null,
+      "closed": false,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "idList": "list001",
+      "idMembers": ["mem001", "mem002"],
+      "idLabels": ["lbl002", "lbl005"],
+      "idChecklists": ["cl001"],
+      "due": "2026-06-20T18:00:00.000Z",
+      "dueComplete": false,
+      "url": "https://trello.com/c/card001",
+      "shortUrl": "https://trello.com/c/card001",
+      "dateLastActivity": "2026-06-10T10:30:00.000Z",
+      "badges": {
+        "comments": 2,
+        "attachments": 1
+      }
+    },
+    {
+      "id": "card002",
+      "name": "修复登录页面加载缓慢问题",
+      "desc": "登录页面首次加载需要5秒以上，需要优化性能。",
+      "closed": false,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "idList": "list002",
+      "idMembers": ["mem002"],
+      "idLabels": ["lbl001", "lbl006"],
+      "idChecklists": ["cl002"],
+      "due": "2026-06-15T12:00:00.000Z",
+      "dueComplete": false,
+      "url": "https://trello.com/c/card002",
+      "shortUrl": "https://trello.com/c/card002",
+      "dateLastActivity": "2026-06-12T14:20:00.000Z",
+      "badges": {
+        "comments": 3,
+        "attachments": 0
+      }
+    },
+    {
+      "id": "card003",
+      "name": "实现用户注册功能",
+      "desc": "完成用户注册模块的后端和前端开发。",
+      "closed": false,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "idList": "list003",
+      "idMembers": ["mem003"],
+      "idLabels": ["lbl002", "lbl005"],
+      "idChecklists": ["cl003"],
+      "due": "2026-06-10T18:00:00.000Z",
+      "dueComplete": true,
+      "url": "https://trello.com/c/card003",
+      "shortUrl": "https://trello.com/c/card003",
+      "dateLastActivity": "2026-06-09T16:45:00.000Z",
+      "badges": {
+        "comments": 1,
+        "attachments": 2
+      }
+    },
+    {
+      "id": "card004",
+      "name": "编写API文档",
+      "desc": "为所有后端接口编写详细的API文档。",
+      "closed": false,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "idList": "list001",
+      "idMembers": ["mem004"],
+      "idLabels": ["lbl003"],
+      "idChecklists": [],
+      "due": null,
+      "dueComplete": false,
+      "url": "https://trello.com/c/card004",
+      "shortUrl": "https://trello.com/c/card004",
+      "dateLastActivity": "2026-06-08T09:00:00.000Z",
+      "badges": {
+        "comments": 0,
+        "attachments": 0
+      }
+    },
+    {
+      "id": "card005",
+      "name": "优化移动端适配",
+      "desc": "确保产品在各种移动设备上都有良好的显示效果。",
+      "closed": false,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "idList": "list002",
+      "idMembers": ["mem001", "mem003"],
+      "idLabels": ["lbl002"],
+      "idChecklists": ["cl004"],
+      "due": "2026-06-22T18:00:00.000Z",
+      "dueComplete": false,
+      "url": "https://trello.com/c/card005",
+      "shortUrl": "https://trello.com/c/card005",
+      "dateLastActivity": "2026-06-12T16:00:00.000Z",
+      "badges": {
+        "comments": 1,
+        "attachments": 0
+      }
+    },
+    {
+      "id": "card006",
+      "name": "旧版数据库迁移脚本",
+      "desc": "已完成的数据库迁移工作",
+      "closed": true,
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "idList": "list004",
+      "idMembers": ["mem002"],
+      "idLabels": ["lbl003"],
+      "idChecklists": ["cl005"],
+      "due": "2026-05-01T18:00:00.000Z",
+      "dueComplete": true,
+      "url": "https://trello.com/c/card006",
+      "shortUrl": "https://trello.com/c/card006",
+      "dateLastActivity": "2026-05-02T10:00:00.000Z",
+      "badges": {
+        "comments": 0,
+        "attachments": 0
+      }
+    }
+  ],
+  "labels": [
+    {
+      "id": "lbl001",
+      "name": "高优先级",
+      "color": "red",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e"
+    },
+    {
+      "id": "lbl002",
+      "name": "中优先级",
+      "color": "yellow",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e"
+    },
+    {
+      "id": "lbl003",
+      "name": "低优先级",
+      "color": "green",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e"
+    },
+    {
+      "id": "lbl004",
+      "name": "",
+      "color": "orange",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e"
+    },
+    {
+      "id": "lbl005",
+      "name": "新功能",
+      "color": "blue",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e"
+    },
+    {
+      "id": "lbl006",
+      "name": "Bug",
+      "color": "black",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e"
+    }
+  ],
+  "checklists": [
+    {
+      "id": "cl001",
+      "name": "设计任务清单",
+      "idCard": "card001",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 1,
+      "checkItems": [
+        {
+          "id": "item001",
+          "name": "绘制线框图",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item002",
+          "name": "设计高保真UI",
+          "state": "incomplete",
+          "due": "2026-06-18T12:00:00.000Z",
+          "idMember": null
+        },
+        {
+          "id": "item003",
+          "name": "准备设计规范文档",
+          "state": "incomplete",
+          "due": null,
+          "idMember": null
+        }
+      ]
+    },
+    {
+      "id": "cl002",
+      "name": "性能检查清单",
+      "idCard": "card002",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 2,
+      "checkItems": [
+        {
+          "id": "item004",
+          "name": "分析网络请求",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item005",
+          "name": "优化图片资源",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item006",
+          "name": "压缩JavaScript和CSS",
+          "state": "incomplete",
+          "due": null,
+          "idMember": null
+        }
+      ]
+    },
+    {
+      "id": "cl003",
+      "name": "开发任务",
+      "idCard": "card003",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 3,
+      "checkItems": [
+        {
+          "id": "item007",
+          "name": "后端API开发",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item008",
+          "name": "前端页面开发",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item009",
+          "name": "单元测试",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item010",
+          "name": "集成测试",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        }
+      ]
+    },
+    {
+      "id": "cl004",
+      "name": "测试设备清单",
+      "idCard": "card005",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 4,
+      "checkItems": [
+        {
+          "id": "item011",
+          "name": "iPhone 14 Pro",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item012",
+          "name": "Samsung Galaxy S23",
+          "state": "incomplete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item013",
+          "name": "iPad Pro",
+          "state": "incomplete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item014",
+          "name": "小米13",
+          "state": "incomplete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item015",
+          "name": "华为Mate 60",
+          "state": "incomplete",
+          "due": null,
+          "idMember": null
+        }
+      ]
+    },
+    {
+      "id": "cl005",
+      "name": "迁移步骤",
+      "idCard": "card006",
+      "idBoard": "5a7f8b9c1d2e3f4a5b6c7d8e",
+      "pos": 5,
+      "checkItems": [
+        {
+          "id": "item016",
+          "name": "数据备份",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item017",
+          "name": "执行迁移脚本",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        },
+        {
+          "id": "item018",
+          "name": "验证数据完整性",
+          "state": "complete",
+          "due": null,
+          "idMember": null
+        }
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": "mem001",
+      "username": "zhangsan",
+      "fullName": "张三",
+      "initials": "ZS",
+      "memberType": "normal"
+    },
+    {
+      "id": "mem002",
+      "username": "lisi",
+      "fullName": "李四",
+      "initials": "LS",
+      "memberType": "normal"
+    },
+    {
+      "id": "mem003",
+      "username": "wangwu",
+      "fullName": "王五",
+      "initials": "WW",
+      "memberType": "normal"
+    },
+    {
+      "id": "mem004",
+      "username": "zhaoliu",
+      "fullName": "赵六",
+      "initials": "ZL",
+      "memberType": "normal"
+    }
+  ],
+  "actions": []
+}

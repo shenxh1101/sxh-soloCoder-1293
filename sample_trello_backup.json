@@ -62,10 +62,10 @@
     },
     {
       "id": "list6",
-      "name": "已完成",
-      "closed": false,
-      "idBoard": "board2",
-      "pos": 3
+      "name": "归档列表",
+      "closed": true,
+      "idBoard": "board3",
+      "pos": 1
     }
   ],
   "members": [
@@ -138,6 +138,96 @@
       "idBoard": "board2"
     }
   ],
+  "checklists": [
+    {
+      "id": "check1",
+      "name": "设计任务清单",
+      "idCard": "card1",
+      "idBoard": "board1",
+      "pos": 1,
+      "checkItems": [
+        {"id": "item1", "name": "绘制线框图", "state": "complete", "due": null},
+        {"id": "item2", "name": "设计高保真UI", "state": "incomplete", "due": "2026-06-18T12:00:00.000Z"},
+        {"id": "item3", "name": "准备设计规范文档", "state": "incomplete", "due": null}
+      ]
+    },
+    {
+      "id": "check2",
+      "name": "性能检查清单",
+      "idCard": "card2",
+      "idBoard": "board1",
+      "pos": 2,
+      "checkItems": [
+        {"id": "item4", "name": "分析网络请求", "state": "complete", "due": null},
+        {"id": "item5", "name": "优化图片资源", "state": "complete", "due": null},
+        {"id": "item6", "name": "压缩JavaScript和CSS", "state": "incomplete", "due": null}
+      ]
+    },
+    {
+      "id": "check3",
+      "name": "开发任务",
+      "idCard": "card3",
+      "idBoard": "board1",
+      "pos": 3,
+      "checkItems": [
+        {"id": "item7", "name": "后端API开发", "state": "complete", "due": null},
+        {"id": "item8", "name": "前端页面开发", "state": "complete", "due": null},
+        {"id": "item9", "name": "单元测试", "state": "complete", "due": null},
+        {"id": "item10", "name": "集成测试", "state": "complete", "due": null}
+      ]
+    },
+    {
+      "id": "check4",
+      "name": "计划内容",
+      "idCard": "card5",
+      "idBoard": "board2",
+      "pos": 4,
+      "checkItems": [
+        {"id": "item11", "name": "市场调研", "state": "complete", "due": null},
+        {"id": "item12", "name": "竞品分析", "state": "incomplete", "due": null},
+        {"id": "item13", "name": "预算编制", "state": "incomplete", "due": null},
+        {"id": "item14", "name": "活动时间表", "state": "incomplete", "due": null}
+      ]
+    },
+    {
+      "id": "check5",
+      "name": "发布清单",
+      "idCard": "card6",
+      "idBoard": "board2",
+      "pos": 5,
+      "checkItems": [
+        {"id": "item15", "name": "准备宣传文案", "state": "complete", "due": null},
+        {"id": "item16", "name": "设计宣传图片", "state": "complete", "due": null},
+        {"id": "item17", "name": "微信公众号发布", "state": "incomplete", "due": "2026-06-16T10:00:00.000Z"},
+        {"id": "item18", "name": "微博发布", "state": "incomplete", "due": "2026-06-16T11:00:00.000Z"}
+      ]
+    },
+    {
+      "id": "check6",
+      "name": "测试设备清单",
+      "idCard": "card8",
+      "idBoard": "board1",
+      "pos": 6,
+      "checkItems": [
+        {"id": "item19", "name": "iPhone 14 Pro", "state": "complete", "due": null},
+        {"id": "item20", "name": "Samsung Galaxy S23", "state": "incomplete", "due": null},
+        {"id": "item21", "name": "iPad Pro", "state": "incomplete", "due": null},
+        {"id": "item22", "name": "小米13", "state": "incomplete", "due": null},
+        {"id": "item23", "name": "华为Mate 60", "state": "incomplete", "due": null}
+      ]
+    },
+    {
+      "id": "check7",
+      "name": "归档项目清单",
+      "idCard": "card7",
+      "idBoard": "board3",
+      "pos": 7,
+      "checkItems": [
+        {"id": "item24", "name": "旧需求整理", "state": "complete", "due": null},
+        {"id": "item25", "name": "代码归档", "state": "complete", "due": null}
+      ]
+    }
+  ],
   "cards": [
     {
       "id": "card1",
@@ -148,41 +238,13 @@
       "idList": "list1",
       "idMembers": ["user1", "user2"],
       "idLabels": ["label2", "label5"],
+      "idChecklists": ["check1"],
       "due": "2026-06-20T18:00:00.000Z",
       "dueComplete": false,
       "url": "https://trello.com/c/abc123",
       "shortUrl": "https://trello.com/c/abc123",
       "dateLastActivity": "2026-06-10T10:30:00.000Z",
-      "badges": {
-        "comments": [{"id": "c1"}, {"id": "c2"}],
-        "attachments": [{"id": "a1"}]
-      },
-      "checklists": [
-        {
-          "id": "check1",
-          "name": "设计任务清单",
-          "checkItems": [
-            {
-              "id": "item1",
-              "name": "绘制线框图",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item2",
-              "name": "设计高保真UI",
-              "state": "incomplete",
-              "due": "2026-06-18T12:00:00.000Z"
-            },
-            {
-              "id": "item3",
-              "name": "准备设计规范文档",
-              "state": "incomplete",
-              "due": null
-            }
-          ]
-        }
-      ]
+      "badges": {"comments": 2, "attachments": 1}
     },
     {
       "id": "card2",
@@ -193,41 +255,13 @@
       "idList": "list2",
       "idMembers": ["user2"],
       "idLabels": ["label1", "label4"],
+      "idChecklists": ["check2"],
       "due": "2026-06-15T12:00:00.000Z",
       "dueComplete": false,
       "url": "https://trello.com/c/def456",
       "shortUrl": "https://trello.com/c/def456",
       "dateLastActivity": "2026-06-12T14:20:00.000Z",
-      "badges": {
-        "comments": [{"id": "c3"}, {"id": "c4"}, {"id": "c5"}],
-        "attachments": []
-      },
-      "checklists": [
-        {
-          "id": "check2",
-          "name": "性能检查清单",
-          "checkItems": [
-            {
-              "id": "item4",
-              "name": "分析网络请求",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item5",
-              "name": "优化图片资源",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item6",
-              "name": "压缩JavaScript和CSS",
-              "state": "incomplete",
-              "due": null
-            }
-          ]
-        }
-      ]
+      "badges": {"comments": 3, "attachments": 0}
     },
     {
       "id": "card3",
@@ -238,47 +272,13 @@
       "idList": "list3",
       "idMembers": ["user3"],
       "idLabels": ["label2", "label5"],
+      "idChecklists": ["check3"],
       "due": "2026-06-10T18:00:00.000Z",
       "dueComplete": true,
       "url": "https://trello.com/c/ghi789",
       "shortUrl": "https://trello.com/c/ghi789",
       "dateLastActivity": "2026-06-09T16:45:00.000Z",
-      "badges": {
-        "comments": [{"id": "c6"}],
-        "attachments": [{"id": "a2"}, {"id": "a3"}]
-      },
-      "checklists": [
-        {
-          "id": "check3",
-          "name": "开发任务",
-          "checkItems": [
-            {
-              "id": "item7",
-              "name": "后端API开发",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item8",
-              "name": "前端页面开发",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item9",
-              "name": "单元测试",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item10",
-              "name": "集成测试",
-              "state": "complete",
-              "due": null
-            }
-          ]
-        }
-      ]
+      "badges": {"comments": 1, "attachments": 2}
     },
     {
       "id": "card4",
@@ -289,16 +289,13 @@
       "idList": "list1",
       "idMembers": ["user4"],
       "idLabels": ["label3"],
+      "idChecklists": [],
       "due": null,
       "dueComplete": false,
       "url": "https://trello.com/c/jkl012",
       "shortUrl": "https://trello.com/c/jkl012",
       "dateLastActivity": "2026-06-08T09:00:00.000Z",
-      "badges": {
-        "comments": [],
-        "attachments": []
-      },
-      "checklists": []
+      "badges": {"comments": 0, "attachments": 0}
     },
     {
       "id": "card5",
@@ -309,47 +306,13 @@
       "idList": "list4",
       "idMembers": ["user1", "user4"],
       "idLabels": ["label6"],
+      "idChecklists": ["check4"],
       "due": "2026-06-25T18:00:00.000Z",
       "dueComplete": false,
       "url": "https://trello.com/c/mno345",
       "shortUrl": "https://trello.com/c/mno345",
       "dateLastActivity": "2026-06-11T11:30:00.000Z",
-      "badges": {
-        "comments": [{"id": "c7"}],
-        "attachments": [{"id": "a4"}]
-      },
-      "checklists": [
-        {
-          "id": "check4",
-          "name": "计划内容",
-          "checkItems": [
-            {
-              "id": "item11",
-              "name": "市场调研",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item12",
-              "name": "竞品分析",
-              "state": "incomplete",
-              "due": null
-            },
-            {
-              "id": "item13",
-              "name": "预算编制",
-              "state": "incomplete",
-              "due": null
-            },
-            {
-              "id": "item14",
-              "name": "活动时间表",
-              "state": "incomplete",
-              "due": null
-            }
-          ]
-        }
-      ]
+      "badges": {"comments": 1, "attachments": 1}
     },
     {
       "id": "card6",
@@ -360,67 +323,30 @@
       "idList": "list5",
       "idMembers": ["user4"],
       "idLabels": ["label7"],
+      "idChecklists": ["check5"],
       "due": "2026-06-18T12:00:00.000Z",
       "dueComplete": false,
       "url": "https://trello.com/c/pqr678",
       "shortUrl": "https://trello.com/c/pqr678",
       "dateLastActivity": "2026-06-12T08:15:00.000Z",
-      "badges": {
-        "comments": [],
-        "attachments": [{"id": "a5"}]
-      },
-      "checklists": [
-        {
-          "id": "check5",
-          "name": "发布清单",
-          "checkItems": [
-            {
-              "id": "item15",
-              "name": "准备宣传文案",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item16",
-              "name": "设计宣传图片",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item17",
-              "name": "微信公众号发布",
-              "state": "incomplete",
-              "due": "2026-06-16T10:00:00.000Z"
-            },
-            {
-              "id": "item18",
-              "name": "微博发布",
-              "state": "incomplete",
-              "due": "2026-06-16T11:00:00.000Z"
-            }
-          ]
-        }
-      ]
+      "badges": {"comments": 0, "attachments": 1}
     },
     {
       "id": "card7",
       "name": "已归档的旧卡片",
       "desc": "这张卡片已经完成并归档",
       "closed": true,
-      "idBoard": "board1",
-      "idList": "list3",
+      "idBoard": "board3",
+      "idList": "list6",
       "idMembers": ["user2"],
       "idLabels": [],
+      "idChecklists": ["check7"],
       "due": "2026-05-01T18:00:00.000Z",
       "dueComplete": true,
       "url": "https://trello.com/c/stu901",
       "shortUrl": "https://trello.com/c/stu901",
       "dateLastActivity": "2026-05-02T10:00:00.000Z",
-      "badges": {
-        "comments": [],
-        "attachments": []
-      },
-      "checklists": []
+      "badges": {"comments": 0, "attachments": 0}
     },
     {
       "id": "card8",
@@ -431,53 +357,13 @@
       "idList": "list2",
       "idMembers": ["user1", "user3"],
       "idLabels": ["label2"],
+      "idChecklists": ["check6"],
       "due": "2026-06-22T18:00:00.000Z",
       "dueComplete": false,
       "url": "https://trello.com/c/vwx234",
       "shortUrl": "https://trello.com/c/vwx234",
       "dateLastActivity": "2026-06-12T16:00:00.000Z",
-      "badges": {
-        "comments": [{"id": "c8"}],
-        "attachments": []
-      },
-      "checklists": [
-        {
-          "id": "check6",
-          "name": "测试设备清单",
-          "checkItems": [
-            {
-              "id": "item19",
-              "name": "iPhone 14 Pro",
-              "state": "complete",
-              "due": null
-            },
-            {
-              "id": "item20",
-              "name": "Samsung Galaxy S23",
-              "state": "incomplete",
-              "due": null
-            },
-            {
-              "id": "item21",
-              "name": "iPad Pro",
-              "state": "incomplete",
-              "due": null
-            },
-            {
-              "id": "item22",
-              "name": "小米13",
-              "state": "incomplete",
-              "due": null
-            },
-            {
-              "id": "item23",
-              "name": "华为Mate 60",
-              "state": "incomplete",
-              "due": null
-            }
-          ]
-        }
-      ]
+      "badges": {"comments": 1, "attachments": 0}
     }
   ]
 }
